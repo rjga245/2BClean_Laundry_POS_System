@@ -1,0 +1,29 @@
+==================================================
+          2B CLEAN LAUNDRY - OFFICIAL RECEIPT     
+==================================================
+Date: 2025-11-13 10:27:53
+Transaction ID: 20
+Order ID: 5346
+Served By Staff ID: 22
+--------------------------------------------------
+🧺 LAUNDRY SERVICE
+Service Type: WASH & DRY
+Load Type: 5
+Machine: Machine Washer & Dryer 1
+Start Time: 10:27:25
+End Time: 12:27:25
+Service Price: $190.00
+--------------------------------------------------
+🧴 ADD-ON PRODUCTS
+- SR (x3) @ $180.00 = $540.00
+- LC (x1) @ $160.00 = $160.00
+- LP (x2) @ $1,000.00 = $2,000.00
+Product Total: $2,700.00
+--------------------------------------------------
+💰 TRANSACTION SUMMARY
+GRAND TOTAL: $2,890.00
+Payment Method: Cash
+AMOUNT PAID: $3,000.00
+CHANGE: $110.00
+==================================================
+Thank you for choosing 2B Clean Laundry!

@@ -1,0 +1,29 @@
+==================================================
+          2B CLEAN LAUNDRY - OFFICIAL RECEIPT     
+==================================================
+Date: 2025-11-13 06:25:40
+Transaction ID: 12
+Order ID: 5338
+Served By Staff ID: 22
+--------------------------------------------------
+🧺 LAUNDRY SERVICE
+Service Type: DRY
+Load Type: 5
+Machine: Machine Dryer 1
+Start Time: 06:25:37
+End Time: 07:55:37
+Service Price: ₱90.00
+--------------------------------------------------
+🧴 ADD-ON PRODUCTS
+- PD (x5) @ ₱120.00 = ₱600.00
+- LC (x5) @ ₱160.00 = ₱800.00
+- LPS (x1) @ ₱40.00 = ₱40.00
+Product Total: ₱1,440.00
+--------------------------------------------------
+💰 TRANSACTION SUMMARY
+GRAND TOTAL: ₱1,530.00
+Payment Method: Cash
+AMOUNT PAID: ₱2,000.00
+CHANGE: ₱470.00
+==================================================
+Thank you for choosing 2B Clean Laundry!
